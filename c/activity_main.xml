@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/prime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Prime" />
+
+    <Button
+        android:id="@+id/sort"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sort" />
+
+    <LinearLayout
+        android:id="@+id/dimLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/inputRaw"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Rows" />
+
+        <EditText
+            android:id="@+id/inputColumn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Columns" />
+
+        <Button
+            android:id="@+id/Dim_inputButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Set Dimensions" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/elimentInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <EditText
+            android:id="@+id/elementInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Element" />
+
+        <Button
+            android:id="@+id/elementInputButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Element" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textMatrix1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Matrix 1" />
+
+    <TextView
+        android:id="@+id/textMatrix2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Matrix 2" />
+
+    <TextView
+        android:id="@+id/textMatrix3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Matrix 3" />
+
+    <Button
+        android:id="@+id/clear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Clear"
+        android:visibility="gone" />
+
+</LinearLayout>

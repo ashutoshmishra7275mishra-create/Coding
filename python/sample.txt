@@ -1,0 +1,3 @@
+Hello, this is a simple text file.
+It contains multiple words.
+Let's count them!
